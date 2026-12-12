@@ -1,0 +1,46 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets & Environment
+.env
+.env.*
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+build/
+
+# Large Databases & Runtime Outputs
+derivgen_tools/data/*.db
+derivgen_tools/data/*.db-wal
+derivgen_tools/data/*.db-shm
+derivgen_tools/outputs/
+*.log
+
+# Legacy decoupled MVP repo & model weights
+derivgen_tools/core/MVP_repo/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Frontend & Tauri build artifacts
+derivgen_ui/node_modules/
+derivgen_ui/dist/
+derivgen_ui/dist-ssr/
+derivgen_ui/src-tauri/target/
+*.local

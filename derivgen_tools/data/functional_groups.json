@@ -1,0 +1,8 @@
+{
+    "Phenolic Hydroxyl": "[OH]c1ccccc1",
+    "Primary Amine": "[NX3H2][#6]",
+    "Secondary Amine": "[NX3;H1;!$(NC=[!#6]);!$(NC#[!#6])]([#6])[#6]",
+    "Carboxylic Acid": "[CX3](=O)[OX2H1]",
+    "Carbonyl (Aldehyde/Ketone)": "[CX3]=[OX1]",
+    "Alcoholic Hydroxyl": "[OX2H1][CX4]"
+}

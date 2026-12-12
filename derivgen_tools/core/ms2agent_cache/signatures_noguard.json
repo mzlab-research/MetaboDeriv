@@ -1,0 +1,2313 @@
+{
+  "424567164cd24e98": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        434.2027
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        390.149,
+        391.152,
+        269.12,
+        268.112,
+        241.101
+      ],
+      "neutral_losses": [
+        45.061,
+        44.058,
+        166.09
+      ]
+    },
+    "chemical_hints": [
+      "carboxyl_loss_pattern",
+      "decarboxylation_present",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_CO2",
+      "loss_C2H5O",
+      "polyphenol_scaffold",
+      "heterocyclic_ring"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "81f20e9a7fefc850": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        370.17
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        269.108,
+        285.139,
+        353.165,
+        283.123,
+        254.097
+      ],
+      "neutral_losses": [
+        18.015,
+        86.041,
+        88.057,
+        102.072,
+        117.083,
+        119.099
+      ]
+    },
+    "chemical_hints": [
+      "water_loss_present",
+      "complex_fragmentation_pattern",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_H2O",
+      "heterocyclic_ring",
+      "polyphenol_scaffold",
+      "loss_86_da",
+      "loss_102_da"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "6f3308aa0d06e114": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        398.17
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        310.134,
+        285.139,
+        269.108,
+        294.103,
+        254.097
+      ],
+      "neutral_losses": [
+        89.046,
+        114.041,
+        130.072,
+        105.077,
+        145.083,
+        147.099
+      ]
+    },
+    "chemical_hints": [
+      "nitrogen_containing",
+      "polar_side_chain",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_C3H7NO2",
+      "loss_C4H8N2O",
+      "loss_C5H10N2O",
+      "heterocyclic_ring",
+      "guanidine_derivative"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "9f02cdf910e054fb": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        469.32
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "very_high",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        311.155,
+        342.197,
+        297.139,
+        286.123,
+        285.139,
+        325.17,
+        396.244,
+        112.112
+      ],
+      "neutral_losses": [
+        159.175,
+        128.133,
+        173.191,
+        184.207,
+        185.191,
+        145.16
+      ]
+    },
+    "chemical_hints": [
+      "polyamine_scaffold",
+      "aliphatic_chain_fragmentation",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "polyamine_scaffold",
+      "loss_159_da",
+      "loss_128_da",
+      "loss_173_da",
+      "loss_184_da"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "a9d4941afa50d769": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        493.21
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        363.161,
+        357.161,
+        348.15,
+        417.172,
+        409.167
+      ],
+      "neutral_losses": [
+        131.059,
+        137.059,
+        146.07,
+        77.048,
+        85.053,
+        31.043
+      ]
+    },
+    "chemical_hints": [
+      "peptide_like_fragmentation",
+      "imidazole_derivative_hint",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_131_da",
+      "loss_137_da",
+      "loss_146_da",
+      "heterocyclic_ring",
+      "dipeptide_scaffold"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "13ceb3cfed37cb7f": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        402.16
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        269.108,
+        386.14,
+        134.393,
+        254.097,
+        359.129
+      ],
+      "neutral_losses": [
+        17.03,
+        44.041,
+        134.062
+      ]
+    },
+    "chemical_hints": [
+      "nitrogen_rich_heterocycle",
+      "small_ring_fragment",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_NH3",
+      "loss_CO2",
+      "loss_C9H8N2",
+      "heterocyclic_ring",
+      "purine_scaffold"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "7789cd6e54f39099": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        534.2
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "high",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        250.094,
+        136.062,
+        500.164,
+        286.123,
+        272.117
+      ],
+      "neutral_losses": [
+        35.04,
+        285.12,
+        249.09
+      ]
+    },
+    "chemical_hints": [
+      "nucleoside_scaffold",
+      "base_fragment_dominant",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_H2O",
+      "loss_CH3",
+      "heterocyclic_ring",
+      "glycosidic_bond"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "071e76bfcfb6cab7": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        450.2
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        286.123,
+        150.405,
+        270.092,
+        284.107,
+        269.12
+      ],
+      "neutral_losses": [
+        18.009,
+        45.056,
+        165.077,
+        167.093,
+        181.108
+      ]
+    },
+    "chemical_hints": [
+      "amine_containing",
+      "hydroxylated",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_H2O",
+      "loss_CH3NH2",
+      "phenolic_OH",
+      "heterocyclic_ring"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "0b649906c9f5b21e": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        420.18
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        286.123,
+        270.092,
+        269.121,
+        268.113,
+        140.401
+      ],
+      "neutral_losses": [
+        135.067,
+        151.098,
+        152.069,
+        153.077
+      ]
+    },
+    "chemical_hints": [
+      "large_side_chain_loss",
+      "aromatic_fragmentation",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_135_da",
+      "loss_151_da",
+      "loss_152_da",
+      "heterocyclic_ring",
+      "polyphenol_scaffold"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "1ee7dce2d6a37ee8": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        449.16
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "medium",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        390.149,
+        270.092,
+        434.139,
+        150.061,
+        268.113
+      ],
+      "neutral_losses": [
+        60.021,
+        180.078
+      ]
+    },
+    "chemical_hints": [
+      "acidic_molecule",
+      "oxygen_rich",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_C2H4O2",
+      "loss_C9H8O4",
+      "phenolic_OH",
+      "polyphenol_scaffold"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "8d75de41ff3da646": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        414.16
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        415.019,
+        323.155,
+        369.16,
+        287.106,
+        285.139
+      ],
+      "neutral_losses": [
+        92.015,
+        46.01,
+        128.064,
+        130.031,
+        18.015
+      ]
+    },
+    "chemical_hints": [
+      "acidic_molecule",
+      "complex_fragmentation",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_H2O",
+      "loss_46_da",
+      "loss_92_da",
+      "loss_128_da",
+      "polyphenol_scaffold"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "3ea112d786cc2b75": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        403.14
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "very_high",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        134.72,
+        254.1,
+        268.11,
+        334.13,
+        253.09
+      ],
+      "neutral_losses": [
+        70.02,
+        136.04,
+        150.05,
+        151.06,
+        163.05,
+        269.43
+      ]
+    },
+    "chemical_hints": [
+      "nitrogen_rich_core",
+      "heterocyclic_fragmentation",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "heterocyclic_ring",
+      "purine_scaffold",
+      "loss_70_da",
+      "loss_136_da",
+      "loss_150_da"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "96f6e39a7e6a2062": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        448.17
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        404.165,
+        375.162,
+        388.17,
+        405.197,
+        269.12
+      ],
+      "neutral_losses": [
+        45.015,
+        74.018,
+        61.01,
+        43.983,
+        180.06,
+        93.036
+      ]
+    },
+    "chemical_hints": [
+      "oxygenated_side_chain_loss",
+      "aromatic_core",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_CO2",
+      "loss_C2H4O2",
+      "loss_CH3",
+      "phenolic_OH",
+      "heterocyclic_ring"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "8e61a7f53dc10ecf": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        432.18
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "very_high",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        286.123,
+        270.092,
+        404.165,
+        254.097,
+        387.186
+      ],
+      "neutral_losses": [
+        29.025,
+        46.004,
+        147.067,
+        163.098,
+        179.093
+      ]
+    },
+    "chemical_hints": [
+      "stable_precursor",
+      "aromatic_fragment_pattern",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_CO",
+      "loss_H2O",
+      "loss_CH3",
+      "phenolic_OH",
+      "heterocyclic_ring"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "23b84612300a918a": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        356.15
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "medium",
+      "top_fragments_mz": [
+        119.056,
+        311.155,
+        283.123,
+        142.866,
+        254.097
+      ],
+      "neutral_losses": [
+        46.005,
+        74.037,
+        103.063,
+        214.294,
+        238.104
+      ]
+    },
+    "chemical_hints": [
+      "stable_core_fragment",
+      "multiple_neutral_losses",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_C2H4O2",
+      "loss_CO2",
+      "loss_C3H6O3",
+      "loss_C11H16O5",
+      "heterocyclic_ring"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "fa7bc65fd078ce02": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        386.16
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "high",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        343.144,
+        297.139,
+        286.123,
+        325.17,
+        341.165
+      ],
+      "neutral_losses": [
+        44.026,
+        90.031,
+        46.005,
+        62.0
+      ]
+    },
+    "chemical_hints": [
+      "carboxylic_acid_derivative",
+      "amine_containing",
+      "aliphatic_side_chain",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_CO2",
+      "loss_C2H4O2",
+      "loss_NO2",
+      "loss_H2O",
+      "amino_acid_scaffold"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "fdc182c2f9acbceb": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        398.2
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        353.202,
+        311.155,
+        297.139,
+        354.205,
+        283.123
+      ],
+      "neutral_losses": [
+        46.008,
+        88.055,
+        102.071,
+        45.005,
+        116.087
+      ]
+    },
+    "chemical_hints": [
+      "carboxylic_acid_likely",
+      "amine_containing",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_CO2",
+      "loss_C2H4O2",
+      "loss_C3H6O2",
+      "loss_C4H8O2",
+      "loss_C5H10O2"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "5ff0461bbbc5d91a": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        422.17
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        378.16,
+        348.15,
+        270.128,
+        334.134,
+        350.166
+      ],
+      "neutral_losses": [
+        45.02,
+        75.03,
+        89.046,
+        73.014,
+        153.052,
+        169.083
+      ]
+    },
+    "chemical_hints": [
+      "nitrogen_containing",
+      "heterocyclic_pattern",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_CO2",
+      "loss_C2H2O",
+      "loss_CH3",
+      "heterocyclic_ring",
+      "amino_acid_derivative"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "5472d1ce81fe5d8d": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        464.17
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "high",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        420.16,
+        286.123,
+        391.157,
+        404.165,
+        269.12
+      ],
+      "neutral_losses": [
+        45.02,
+        43.99,
+        61.02,
+        74.02
+      ]
+    },
+    "chemical_hints": [
+      "carboxyl_loss",
+      "amine_loss",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_CO2",
+      "loss_CH3NH2",
+      "loss_C2H5O",
+      "loss_C2H3NO",
+      "polyphenol_scaffold"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "3f7b511fdc6d1232": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        413.21
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        369.2,
+        285.14,
+        269.11,
+        138.08,
+        123.07
+      ],
+      "neutral_losses": [
+        45.02,
+        44.02,
+        129.08,
+        145.11
+      ]
+    },
+    "chemical_hints": [
+      "amine_containing",
+      "carboxyl_loss_pattern",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_CO2",
+      "loss_C2H5O",
+      "loss_C5H11NO2",
+      "aliphatic_amine",
+      "amino_acid_derivative"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "714512c84b84d7c5": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        372.14
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "medium",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        286.123,
+        327.15,
+        343.144,
+        287.126,
+        209.046
+      ],
+      "neutral_losses": [
+        87.027,
+        46.0,
+        30.006,
+        86.024,
+        164.104,
+        110.274
+      ]
+    },
+    "chemical_hints": [
+      "small_polar_molecule",
+      "amine_containing",
+      "oxygenated_loss",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_CH3OH",
+      "loss_C2H5N",
+      "loss_CO2",
+      "loss_H2O",
+      "aliphatic_amine",
+      "carboxylic_acid_derivative"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "a2292268048f51ad": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        400.1427
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "very_high",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        311.155,
+        270.128,
+        341.129,
+        297.139,
+        286.123
+      ],
+      "neutral_losses": [
+        89.995,
+        131.022,
+        60.021,
+        104.011,
+        115.027,
+        147.053
+      ]
+    },
+    "chemical_hints": [
+      "acidic_molecule",
+      "carboxyl_loss_pattern",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_C2H4O2",
+      "loss_CO2",
+      "loss_H2O",
+      "carboxylic_acid",
+      "amino_acid_derivative"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "adfec1d09a0681d8": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        436.18
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "medium",
+      "top_fragments_mz": [
+        145.733,
+        286.123,
+        146.068,
+        419.176,
+        174.878
+      ],
+      "neutral_losses": [
+        18.014,
+        151.067,
+        262.312,
+        291.122
+      ]
+    },
+    "chemical_hints": [
+      "water_loss_present",
+      "large_neutral_loss",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_H2O",
+      "phenolic_OH",
+      "heterocyclic_ring",
+      "polyphenol_scaffold"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "5124915efef2731f": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        392.12
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        108.045,
+        286.123,
+        209.046,
+        370.462,
+        169.954
+      ],
+      "neutral_losses": [
+        285.085,
+        107.007,
+        184.084,
+        22.668,
+        223.176,
+        250.996
+      ]
+    },
+    "chemical_hints": [
+      "sulfur_containing_loss",
+      "high_fragmentation_density",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_H2O",
+      "loss_CO",
+      "loss_CH3",
+      "heterocyclic_ring",
+      "sulfonate_group"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "cf05d0c7739a1557": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        443.2
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        286.123,
+        148.074,
+        270.092,
+        413.165,
+        284.107
+      ],
+      "neutral_losses": [
+        31.045,
+        158.087,
+        160.103,
+        174.118
+      ]
+    },
+    "chemical_hints": [
+      "nitrogen_containing",
+      "aromatic_scaffold",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_CH3",
+      "heterocyclic_ring",
+      "polyphenol_scaffold",
+      "loss_31_da"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "0bd749f63d9847c0": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        465.15
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        420.16,
+        270.092,
+        268.112,
+        404.128,
+        421.163
+      ],
+      "neutral_losses": [
+        46.0,
+        62.032,
+        44.997,
+        182.053,
+        196.068,
+        198.048
+      ]
+    },
+    "chemical_hints": [
+      "acidic_molecule",
+      "oxygenated_loss_pattern",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_H2O",
+      "loss_CO2",
+      "loss_C2H4O2",
+      "polyphenol_scaffold",
+      "heterocyclic_ring"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "85270f8d0f29d439": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        427.2028
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        297.139,
+        285.139,
+        142.742,
+        144.081,
+        171.288
+      ],
+      "neutral_losses": [
+        131.071,
+        143.071,
+        130.068
+      ]
+    },
+    "chemical_hints": [
+      "nitrogen_containing",
+      "aromatic_scaffold",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_131_da",
+      "loss_143_da",
+      "loss_130_da",
+      "indole_scaffold",
+      "tryptamine_derivative"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "93be5f3ea11030a7": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        437.16
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "medium",
+      "top_fragments_mz": [
+        286.123,
+        146.061,
+        270.092,
+        287.126,
+        146.396
+      ],
+      "neutral_losses": [
+        152.047,
+        168.078,
+        292.109
+      ]
+    },
+    "chemical_hints": [
+      "large_neutral_loss",
+      "stable_core_fragment",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_C8H8O3",
+      "loss_C9H8O4",
+      "loss_C15H16O6",
+      "phenolic_OH",
+      "polyphenol_scaffold"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "ad4dd54e04549289": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        441.21
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        424.21,
+        382.19,
+        285.14,
+        398.23,
+        147.41
+      ],
+      "neutral_losses": [
+        18.01,
+        60.03,
+        43.99,
+        17.0
+      ]
+    },
+    "chemical_hints": [
+      "water_loss",
+      "small_molecule_loss",
+      "complex_fragmentation",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_H2O",
+      "loss_C2H4O2",
+      "loss_CO2",
+      "loss_NH3",
+      "heterocyclic_ring"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "f2d69a97f994c86e": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        388.12
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        302.1,
+        303.103,
+        268.113
+      ],
+      "neutral_losses": [
+        87.03,
+        86.03,
+        121.02
+      ]
+    },
+    "chemical_hints": [
+      "sulfur_containing_loss",
+      "acidic_molecule",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_C4H7NO2",
+      "loss_C4H6O2",
+      "loss_C5H7NO3",
+      "thiol_derivative",
+      "amino_acid_scaffold"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "5c56a6e1cf3d39e6": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        413.17
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        397.155,
+        414.015,
+        323.155,
+        287.111,
+        286.103
+      ],
+      "neutral_losses": [
+        17.025,
+        16.022,
+        91.025,
+        127.069,
+        128.077
+      ]
+    },
+    "chemical_hints": [
+      "small_neutral_loss",
+      "complex_fragmentation",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_NH3",
+      "loss_O",
+      "loss_C7H7",
+      "loss_C9H13N",
+      "high_fragment_density"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "0c106c540f557f13": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        475.2
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        341.129,
+        459.171,
+        285.139,
+        297.139,
+        270.128
+      ],
+      "neutral_losses": [
+        135.071,
+        17.029,
+        191.061,
+        179.061,
+        206.072,
+        63.035
+      ]
+    },
+    "chemical_hints": [
+      "complex_fragmentation",
+      "multiple_major_pathways",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_NH3",
+      "heterocyclic_ring",
+      "amine_side_chain",
+      "carbonyl_loss"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "8d3e9d67d3c43f58": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        416.15
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        323.155,
+        371.158,
+        307.123,
+        285.139,
+        269.108
+      ],
+      "neutral_losses": [
+        94.005,
+        46.002,
+        110.037,
+        132.021,
+        148.052,
+        163.063
+      ]
+    },
+    "chemical_hints": [
+      "sulfur_containing_loss",
+      "complex_fragmentation",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_C2H6S",
+      "loss_H2O",
+      "loss_CO2",
+      "amino_acid_scaffold",
+      "thioether_group"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "a03365149b68e7e8": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        458.16
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "very_high",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        415.181,
+        153.061,
+        286.123,
+        284.107,
+        416.184
+      ],
+      "neutral_losses": [
+        43.989,
+        42.986,
+        173.047,
+        175.063
+      ]
+    },
+    "chemical_hints": [
+      "stable_precursor",
+      "low_energy_fragmentation",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_CO2",
+      "loss_C2H2O",
+      "phenolic_OH",
+      "heterocyclic_ring"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "e79bfb34b3d71983": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        378.18
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        362.166,
+        297.139,
+        285.139,
+        350.166,
+        336.15
+      ],
+      "neutral_losses": [
+        17.024,
+        29.024,
+        43.04,
+        82.051,
+        94.051
+      ]
+    },
+    "chemical_hints": [
+      "nitrogen_containing_loss",
+      "amine_functionality",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_NH3",
+      "loss_C2H5",
+      "loss_C3H7",
+      "heterocyclic_ring",
+      "polyamine_scaffold"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "6282d8349baeca1d": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        384.18
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        339.186,
+        283.123,
+        340.189,
+        309.139,
+        295.123
+      ],
+      "neutral_losses": [
+        46.0,
+        102.07,
+        45.0,
+        76.05
+      ]
+    },
+    "chemical_hints": [
+      "small_amino_acid_derivative",
+      "ester_or_carboxyl_loss",
+      "side_chain_clipping",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_CO2",
+      "loss_HCOOH",
+      "loss_C3H7NO2",
+      "aliphatic_side_chain",
+      "carboxylic_acid_group"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "b04ac1094afdc096": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        479.17
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "very_high",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        434.176,
+        405.173,
+        390.149,
+        286.123,
+        160.065
+      ],
+      "neutral_losses": [
+        46.004,
+        75.007,
+        90.031,
+        194.057
+      ]
+    },
+    "chemical_hints": [
+      "acidic_molecule",
+      "oxygenated_side_chain",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_H2O",
+      "loss_CO2",
+      "methoxy",
+      "phenolic_OH",
+      "polyphenol_scaffold"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "24027e6691fce24f": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        471.2
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        341.129,
+        285.139,
+        426.197,
+        297.139,
+        157.406
+      ],
+      "neutral_losses": [
+        131.07,
+        187.06,
+        46.0,
+        175.06
+      ]
+    },
+    "chemical_hints": [
+      "indole_scaffold",
+      "amino_acid_derivative",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_131_da",
+      "loss_187_da",
+      "loss_46_da",
+      "indole_scaffold",
+      "heterocyclic_ring"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "c6ebfc61b3a3e6ca": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        651.22
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        401.132,
+        499.169,
+        286.123,
+        329.111,
+        136.062
+      ],
+      "neutral_losses": [
+        251.098,
+        153.061,
+        285.111
+      ]
+    },
+    "chemical_hints": [
+      "complex_fragmentation",
+      "multiple_large_losses",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_C14H13O4",
+      "loss_C9H9O2",
+      "loss_C15H9O5",
+      "heterocyclic_ring",
+      "polyphenol_scaffold"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "b955bdd0d3d7151e": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        666.25
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        214.522,
+        595.773,
+        204.764,
+        442.514,
+        494.653
+      ],
+      "neutral_losses": [
+        71.487,
+        224.746,
+        172.607,
+        298.156,
+        14.212,
+        117.57
+      ]
+    },
+    "chemical_hints": [
+      "complex_fragmentation",
+      "multiple_large_losses",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_C5H11",
+      "loss_C16H32O",
+      "loss_C12H20O",
+      "loss_C22H34O",
+      "loss_CH2",
+      "loss_C9H9"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "b9c28bee8d1a3347": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        412.26
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "very_high",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        285.139,
+        297.139,
+        325.17,
+        137.761,
+        311.155
+      ],
+      "neutral_losses": [
+        128.131,
+        116.131,
+        88.1,
+        102.115,
+        71.073
+      ]
+    },
+    "chemical_hints": [
+      "polyamine_scaffold",
+      "aliphatic_chain",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_C9H20N2",
+      "loss_C8H16N2",
+      "loss_C6H12N2",
+      "polyamine_scaffold",
+      "aliphatic_amine"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "00f29e266de1e5ce": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        435.14
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        286.123,
+        284.107,
+        268.113,
+        270.092,
+        254.097,
+        241.102,
+        145.389
+      ],
+      "neutral_losses": [
+        150.027,
+        152.043,
+        168.037,
+        166.058,
+        182.053
+      ]
+    },
+    "chemical_hints": [
+      "high_fragmentation",
+      "large_neutral_loss",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_150_da",
+      "loss_152_da",
+      "loss_168_da",
+      "polyphenol_scaffold",
+      "heterocyclic_ring"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "e03ab85f2a5009aa": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        355.2
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "medium",
+      "top_fragments_mz": [
+        285.14,
+        118.74,
+        286.14,
+        339.19,
+        142.49
+      ],
+      "neutral_losses": [
+        71.07,
+        17.02
+      ]
+    },
+    "chemical_hints": [
+      "amine_containing",
+      "aliphatic_chain",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_C4H9N",
+      "loss_NH3",
+      "polyamine_scaffold",
+      "aliphatic_amine"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "da70d928abf6470b": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        478.2
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "very_high",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        434.176,
+        269.121,
+        405.173,
+        390.15,
+        268.113
+      ],
+      "neutral_losses": [
+        45.024,
+        61.019,
+        74.027,
+        89.05
+      ]
+    },
+    "chemical_hints": [
+      "stable_precursor",
+      "complex_fragmentation",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_C2H5O",
+      "loss_CH3CHO2",
+      "loss_C3H6O2",
+      "loss_C4H9O2",
+      "heterocyclic_ring",
+      "oxygenated_sidechain"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "c62234f0a7fbdc1d": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        697.48
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "very_high",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        432.196,
+        591.867,
+        687.438,
+        209.046,
+        655.246,
+        333.194
+      ],
+      "neutral_losses": [
+        266.294,
+        106.623,
+        43.244,
+        54.908,
+        211.735
+      ]
+    },
+    "chemical_hints": [
+      "lipophilic_tail",
+      "oxygenated_ring_system",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_C2H2O",
+      "long_aliphatic_chain",
+      "cyclic_scaffold",
+      "high_mass_precursor"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "5950423a0ada24b9": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        432.22
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        268.113,
+        269.12,
+        241.102,
+        375.162,
+        388.17
+      ],
+      "neutral_losses": [
+        165.117,
+        164.11,
+        192.128,
+        58.068,
+        45.06,
+        166.125
+      ]
+    },
+    "chemical_hints": [
+      "large_neutral_loss",
+      "nitrogen_containing",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_C9H15NO",
+      "loss_C9H14NO",
+      "loss_C10H16O2",
+      "loss_C3H8O",
+      "loss_CH3NH2",
+      "alkaloid_scaffold"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "0090285d7dabb2d4": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        389.14
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "very_high",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        284.107,
+        374.118,
+        268.112,
+        256.112,
+        241.089
+      ],
+      "neutral_losses": [
+        16.032,
+        106.043,
+        122.038,
+        134.038,
+        149.061
+      ]
+    },
+    "chemical_hints": [
+      "aromatic_scaffold",
+      "oxygenated_substituents",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_CH4",
+      "loss_C8H10",
+      "loss_C9H14",
+      "phenolic_OH",
+      "methoxy",
+      "polyphenol_scaffold"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "0d7e5a354ac5ecb3": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        418.17
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        270.128,
+        254.097,
+        286.123,
+        388.134,
+        403.144
+      ],
+      "neutral_losses": [
+        31.046,
+        133.057,
+        149.052,
+        149.088,
+        164.075,
+        165.083
+      ]
+    },
+    "chemical_hints": [
+      "nitrogen_containing",
+      "oxygenated_fragment",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_CH3",
+      "heterocyclic_ring",
+      "polyphenol_scaffold",
+      "loss_133_da",
+      "loss_149_da"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "024fbe7a92b6ae44": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        493.2
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "very_high",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        418.18,
+        286.123,
+        434.175,
+        433.191,
+        269.12
+      ],
+      "neutral_losses": [
+        76.03,
+        60.035,
+        208.087,
+        61.019
+      ]
+    },
+    "chemical_hints": [
+      "hydrazine_derivative",
+      "dihydroxy_benzene_motif",
+      "carboxylic_acid_group",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_CO2",
+      "loss_C2H4O2",
+      "hydrazine_scaffold",
+      "polyphenol_scaffold",
+      "decarboxylation_pattern"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "4b6698a0d254d85f": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        462.2
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        418.181,
+        269.12,
+        268.113,
+        257.12,
+        241.102
+      ],
+      "neutral_losses": [
+        45.02,
+        194.08,
+        206.08,
+        222.1
+      ]
+    },
+    "chemical_hints": [
+      "amine_containing",
+      "aromatic_fragment",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_CO2",
+      "loss_C2H5NO2",
+      "loss_CH2O2",
+      "phenolic_OH",
+      "heterocyclic_ring"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "ec93313ba8c1dac0": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        448.21
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        149.75,
+        165.09,
+        297.14,
+        150.08,
+        283.12
+      ],
+      "neutral_losses": [
+        16.03,
+        152.08,
+        284.13,
+        299.14,
+        299.47
+      ]
+    },
+    "chemical_hints": [
+      "methoxy_substituted",
+      "aromatic_amine_scaffold",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "loss_CH3",
+      "loss_OCH3",
+      "methoxy",
+      "phenethylamine_scaffold",
+      "aromatic_ring_fragment"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "d986a2c78700bf6d": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        446.2
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        149.073,
+        286.123,
+        147.068,
+        270.128,
+        118.066
+      ],
+      "neutral_losses": [
+        298.137,
+        161.087,
+        177.082,
+        285.155,
+        177.118,
+        193.113
+      ]
+    },
+    "chemical_hints": [
+      "nitrogen_containing",
+      "aromatic_scaffold",
+      "实验背景（已知条件，非推断）：本谱来自 FMP-10（10-甲基吖啶鎓）衍生化代谢物的正离子 MS/MS，母离子加合物为 [M+C20H14N]+（电荷 z=1，FMP 标签自带正电荷，无需再加质子）。FMP 标签阳离子 C20H14N+ 的精确 m/z=268.1121，常为基峰或强峰；候选结构均为「母体代谢物+FMP 标签」的衍生化阳离子，其 SMILES 含吖啶鎓环（如 C[n+]1ccc(...)cc1）。判断碎片时：m/z 268.1121 及含标签的碎片支持候选；母体部分的中性丢失应与候选的母体官能团一致。候选给出的 molecular_formula/exact_mass 是衍生化离子式及其质量，应与母离子 m/z 直接比较（ppm 级）。"
+    ],
+    "retrieval_terms": [
+      "heterocyclic_ring",
+      "phenolic_OH",
+      "loss_H2O",
+      "loss_CH3",
+      "loss_CO"
+    ],
+    "likely_ion_forms": [
+      "[M+C20H14N]+"
+    ]
+  },
+  "9fce9141fb7de660": {
+    "analysis_type": "ms_retrieval_signature",
+    "mass_anchor": {
+      "likely_ion_forms": [
+        "[M+H]+"
+      ],
+      "neutral_mass_hypotheses": [
+        524.2
+      ]
+    },
+    "spectrum_profile": {
+      "precursor_dominance": "low",
+      "fragmentation_richness": "high",
+      "top_fragments_mz": [
+        406.144,
+        135.385,
+        286.123,
+        378.149,
+        162.46
+      ],
+      "neutral_losses": [
+        119.066
+      ]
+    },
+    "chemical_hints": [
+      "dominant_fragment_406",
+      "large_neutral_loss_119"
+    ],
+    "retrieval_terms": [
+      "loss_119_da",
+      "fragment_406",
+      "fragment_135",
+      "fragment_286",
+      "heterocyclic_ring"
+    ]
+  }
+}
